@@ -1,0 +1,23 @@
+{
+    "version": "0.1.0",
+    "name": "HitechcloudDns.name",
+    "description": "HitechcloudDns.description",
+    "authors": [
+        {
+            "name": "HiTechCloud",
+            "url": "https://github.com/hitechcloudvn/hitechcloud-blesta-dns"
+        }
+    ],
+    "service": {
+        "name_key": "hitechcloud_domain"
+    },
+    "package": {
+        "name_key": "hitechcloud_domain"
+    },
+    "module": {
+        "row": "HitechcloudDns.module_row",
+        "rows": "HitechcloudDns.module_row_plural",
+        "row_key": "account_name"
+    },
+    "icon": "bi-cloud"
+}
